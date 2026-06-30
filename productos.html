@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos | El Decorador</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="contenedor-header">
+
+        <div class="logo-box">
+
+            <img src="img/logo.png" alt="Logo" class="logo">
+
+            <div>
+
+                <h1>EL DECORADOR</h1>
+
+                <p>Construcción y Decoración</p>
+
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="productos.html">Productos</a>
+
+            <a href="carrito.html">
+
+                <i class="fas fa-shopping-cart"></i>
+
+                (<span id="contador">0</span>)
+
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="catalogo">
+
+    <h2>Nuestro Catálogo</h2>
+
+    <input
+        type="text"
+        id="buscar"
+        placeholder="Buscar productos..."
+        onkeyup="filtrarProductos()"
+    >
+
+    <div class="productos" id="contenedorProductos">
+
+        <!-- PRODUCTO 1 -->
+        <div class="card producto">
+            <img src="img/cemento-cruzazul.jpg" alt="Cemento Cruz Azul">
+            <h3>Cemento Cruz Azul</h3>
+            <p>$180</p>
+            <button onclick="agregarCarrito('Cemento Cruz Azul',180)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="card producto">
+            <img src="img/pintura-azul.jpg" alt="Pintura Azul">
+            <h3>Pintura Azul 19L</h3>
+            <p>$350</p>
+            <button onclick="agregarCarrito('Pintura Azul 19L',350)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="card producto">
+            <img src="img/azulejo-decorativo.jpg" alt="Azulejo">
+            <h3>Azulejo Decorativo</h3>
+            <p>$250</p>
+            <button onclick="agregarCarrito('Azulejo Decorativo',250)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="card producto">
+            <img src="img/yeso.jpg" alt="Yeso">
+            <h3>Yeso para Construcción</h3>
+            <p>$120</p>
+            <button onclick="agregarCarrito('Yeso para Construcción',120)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="card producto">
+            <img src="img/impermeabilizante.jpg" alt="Impermeabilizante">
+            <h3>Impermeabilizante 5L</h3>
+            <p>$780</p>
+            <button onclick="agregarCarrito('Impermeabilizante 5L',780)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 6 -->
+        <div class="card producto">
+            <img src="img/mortero.jpg" alt="Mortero">
+            <h3>Mortero Profesional</h3>
+            <p>$220</p>
+            <button onclick="agregarCarrito('Mortero Profesional',220)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 7 -->
+        <div class="card producto">
+            <img src="img/loseta.jpg" alt="Loseta">
+            <h3>Loseta Moderna</h3>
+            <p>$320</p>
+            <button onclick="agregarCarrito('Loseta Moderna',320)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 8 -->
+        <div class="card producto">
+            <img src="img/brochas.jpg" alt="Brochas">
+            <h3>Brochas y Rodillos</h3>
+            <p>$90</p>
+            <button onclick="agregarCarrito('Brochas y Rodillos',90)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 9 -->
+        <div class="card producto">
+            <img src="img/grava.jpg" alt="Grava">
+            <h3>Grava</h3>
+            <p>$300</p>
+            <button onclick="agregarCarrito('Grava',300)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 10 -->
+        <div class="card producto">
+            <img src="img/arena.jpg" alt="Arena">
+            <h3>Arena para Construcción</h3>
+            <p>$280</p>
+            <button onclick="agregarCarrito('Arena para Construcción',280)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 11 -->
+        <div class="card producto">
+            <img src="img/tabique.jpg" alt="Tabique">
+            <h3>Tabique Rojo</h3>
+            <p>$8</p>
+            <button onclick="agregarCarrito('Tabique Rojo',8)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 12 -->
+        <div class="card producto">
+            <img src="img/varilla.jpg" alt="Varilla">
+            <h3>Varilla 3/8</h3>
+            <p>$180</p>
+            <button onclick="agregarCarrito('Varilla 3/8',180)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 13 -->
+        <div class="card producto">
+            <img src="img/tinaco.jpg" alt="Tinaco">
+            <h3>Tinaco 1100L</h3>
+            <p>$2400</p>
+            <button onclick="agregarCarrito('Tinaco 1100L',2400)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 14 -->
+        <div class="card producto">
+            <img src="img/pegazulejo.jpg" alt="Pegazulejo">
+            <h3>Pegazulejo</h3>
+            <p>$190</p>
+            <button onclick="agregarCarrito('Pegazulejo',190)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <!-- PRODUCTO 15 -->
+        <div class="card producto">
+            <img src="img/sellador.jpg" alt="Sellador">
+            <h3>Sellador Acrílico</h3>
+            <p>$420</p>
+            <button onclick="agregarCarrito('Sellador Acrílico',420)">
+                Agregar al carrito
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<a href="https://wa.me/529530000000" class="whatsapp">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+<footer>
+
+    <p>© 2026 El Decorador</p>
+
+    <p>
+        Materiales para Construcción,
+        Remodelación y Decoración.
+    </p>
+
+</footer>
+
+<script src="carrito.js"></script>
+
+</body>
+</html>

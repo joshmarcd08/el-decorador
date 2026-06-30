@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito | El Decorador</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="contenedor-header">
+
+        <div class="logo-box">
+
+            <img src="logo.png" class="logo">
+
+            <div>
+                <h1>EL DECORADOR</h1>
+                <p>Construcción y Decoración</p>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+
+            <a href="carrito.html">
+                <i class="fas fa-shopping-cart"></i>
+                (<span id="contador">0</span>)
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="carrito">
+
+    <h2>🛒 Tu Carrito de Compras</h2>
+
+    <div class="tabla-carrito">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+
+            <tbody id="listaCarrito"></tbody>
+
+        </table>
+
+    </div>
+
+    <div class="resumen">
+
+        <h3>Total: $<span id="total">0</span></h3>
+
+        <button class="btn-vaciar" onclick="vaciarCarrito()">
+            Vaciar carrito
+        </button>
+
+    </div>
+
+</section>
+
+<a href="https://wa.me/529530000000" class="whatsapp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<footer>
+    <p>© 2026 El Decorador</p>
+</footer>
+
+<script src="carrito.js"></script>
+
+</body>
+</html>
